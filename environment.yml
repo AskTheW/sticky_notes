@@ -1,0 +1,10 @@
+name: py-sticky-notes
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pyside6
+  - requests
+  - pip
+  - pip:
+      - pyinstaller
