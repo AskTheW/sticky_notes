@@ -1,6 +1,6 @@
 # Python Desktop Sticky Notes
 
-Python + PySide6 desktop notes app (no Node.js required).
+Python + PySide6 desktop notes app.
 
 ## Features
 
